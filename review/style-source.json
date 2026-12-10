@@ -1,0 +1,19 @@
+{
+  "standard_version": "2026-12-10.5",
+  "standard_sha256": "754e8663001c0774428e3c3c824596c26b1cff4899f01e3146f1e2370e1f45de",
+  "sources": [
+    {
+      "name": "review-controls.css",
+      "sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
+    },
+    {
+      "name": "test-browser.css",
+      "sha256": "680fb39f67cc96b2c8c96991c3891d7dbd6d4241a27bbbfe95c22d882f69f29a"
+    },
+    {
+      "name": "test-browser.js",
+      "sha256": "95c7fd62efc23b654d7f49158b38a3f9b42b5cdbb82db678c350bcfb90ae9a22"
+    }
+  ],
+  "generated_sha256": "187596f15395224908072eeb2d97d793fbed7819171f9335752d4f10a91f418f"
+}

@@ -1,0 +1,41 @@
+[
+  {
+    "panel": "api",
+    "identity": {
+      "report_id": "review-263fe64526f7e4203afcf9f2",
+      "run_id": "space-task-regression-api-cbc418ab09bcb582f802",
+      "environment": "test",
+      "source_digest": "cbc418ab09bcb582f802269abdf7d954f5a8c3bf2cac2dc4d3079ddfb0d1ad45"
+    },
+    "cases": 189,
+    "file": "api.json",
+    "standard_version": "2026-12-10.5",
+    "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
+  },
+  {
+    "panel": "mac",
+    "identity": {
+      "report_id": "review-18b8d63021a85e86e3a064e6",
+      "run_id": "space-task-regression-mac-64ff6bd212a2b6ef8b19",
+      "environment": "test",
+      "source_digest": "64ff6bd212a2b6ef8b19f9a092b322719871cd3b3f589a9913f76f5675cf4fad"
+    },
+    "cases": 26,
+    "file": "mac.json",
+    "standard_version": "2026-12-10.5",
+    "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
+  },
+  {
+    "panel": "ios",
+    "identity": {
+      "report_id": "review-0eeac3c374c7f2c32d1d2f54",
+      "run_id": "space-task-regression-ios-cd3686cac0a23fde8b2a",
+      "environment": "test",
+      "source_digest": "cd3686cac0a23fde8b2a6fc53bef098d16b770e8c95d6f2502904afd19d9ab0a"
+    },
+    "cases": 19,
+    "file": "ios.json",
+    "standard_version": "2026-12-10.5",
+    "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
+  }
+]
