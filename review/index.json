@@ -15,12 +15,12 @@
   {
     "panel": "mac",
     "identity": {
-      "report_id": "review-18b8d63021a85e86e3a064e6",
-      "run_id": "space-task-regression-mac-64ff6bd212a2b6ef8b19",
+      "report_id": "review-63625e469039687bab2deed6",
+      "run_id": "space-task-regression-mac-6599e3da17b4011d0a3e",
       "environment": "test",
-      "source_digest": "64ff6bd212a2b6ef8b19f9a092b322719871cd3b3f589a9913f76f5675cf4fad"
+      "source_digest": "6599e3da17b4011d0a3e3dd90b23a9bb8ab9b8f6e210bc537634a2119641ff01"
     },
-    "cases": 26,
+    "cases": 32,
     "file": "mac.json",
     "standard_version": "2026-12-10.8",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
@@ -28,12 +28,12 @@
   {
     "panel": "ios",
     "identity": {
-      "report_id": "review-0eeac3c374c7f2c32d1d2f54",
-      "run_id": "space-task-regression-ios-cd3686cac0a23fde8b2a",
+      "report_id": "review-b372f30c9e869305b900927f",
+      "run_id": "space-task-regression-ios-6d555561e2fb81139222",
       "environment": "test",
-      "source_digest": "cd3686cac0a23fde8b2a6fc53bef098d16b770e8c95d6f2502904afd19d9ab0a"
+      "source_digest": "6d555561e2fb811392225d8d22c23ed0a54099238191caf3eed721b2899fe49c"
     },
-    "cases": 19,
+    "cases": 25,
     "file": "ios.json",
     "standard_version": "2026-12-10.8",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"

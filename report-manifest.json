@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T15:51:49+09:00",
+  "generated_at": "2026-12-10T16:52:35+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -2280,7 +2280,7 @@
     },
     "ui": {
       "counts": {
-        "skipped": 45
+        "skipped": 57
       },
       "cases": [
         {
@@ -2822,6 +2822,150 @@
           "source_screenshot_count": 0,
           "step_definition_count": 4,
           "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-0640902419",
+          "name": "iOS新建提醒后，Mac能看到相同配置（iOS侧）",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-066F52AAF9",
+          "name": "iOS新建提醒后，Mac能看到相同配置（Mac侧）",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 6,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-2994B652F5",
+          "name": "Mac修改提醒后，iOS重新进入显示新配置（iOS侧）",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-BA8E20AD8B",
+          "name": "Mac修改提醒后，iOS重新进入显示新配置（Mac侧）",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-9B3E1F4D32",
+          "name": "已停止提醒在两端显示一致（iOS侧）",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-FB201D959D",
+          "name": "已停止提醒在两端显示一致（Mac侧）",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-2B026A117E",
+          "name": "iOS继续提醒后，Mac显示运行中（iOS侧）",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-6BD6C2E947",
+          "name": "iOS继续提醒后，Mac显示运行中（Mac侧）",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 3,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-7A585EB625",
+          "name": "Mac完成更新后，iOS刷新显示新的更新状态（iOS侧）",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-84AFA9FD87",
+          "name": "Mac完成更新后，iOS刷新显示新的更新状态（Mac侧）",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-056DC14504",
+          "name": "Mac删除提醒后，iOS不再显示旧卡片（iOS侧）",
+          "status": "skipped",
+          "report_client": "ios",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-U-1764E79C25",
+          "name": "Mac删除提醒后，iOS不再显示旧卡片（Mac侧）",
+          "status": "skipped",
+          "report_client": "mac",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 5,
+          "actual_step_count": 0
         }
       ]
     }
@@ -2941,6 +3085,66 @@
       "id": "RG-TK-U-7EF330097B",
       "client": "mac",
       "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-0640902419",
+      "client": "mac",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-066F52AAF9",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-2994B652F5",
+      "client": "mac",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-BA8E20AD8B",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-9B3E1F4D32",
+      "client": "mac",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-FB201D959D",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-2B026A117E",
+      "client": "mac",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-6BD6C2E947",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-7A585EB625",
+      "client": "mac",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-84AFA9FD87",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-056DC14504",
+      "client": "mac",
+      "reason": "不适用本报告客户端"
+    },
+    {
+      "id": "RG-TK-U-1764E79C25",
+      "client": "ios",
+      "reason": "不适用本报告客户端"
     }
   ],
   "evidence_issues": [],
@@ -2950,5 +3154,5 @@
   "report_media_policy": "E2E成功附截图，失败附问题截图和录屏；只有失败用例附录屏。API仅失败附媒体；本地原始证据保留。",
   "report_family": "space-task-regression",
   "classification": "空间/项目/任务 → 业务能力 → 核心场景",
-  "source_state_digest": "10f765c7f7c729f270e91c37dbcaa431cb3133114b8d3ce1847b9b08a1b8a301"
+  "source_state_digest": "3f0e0dea6934e70ea6a38bb134d0ebeb5985dcdb50911b78707ebc0920111874"
 }

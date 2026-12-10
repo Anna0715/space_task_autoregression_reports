@@ -3,7 +3,7 @@
   "panels": {
     "api": {
       "referenced_attachments": 189,
-      "unreferenced_bytes_removed": 116198,
+      "unreferenced_bytes_removed": 145688,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
       "json_whitespace_bytes_saved": 35364,
@@ -11,20 +11,20 @@
       "identical_attachments": []
     },
     "mac": {
-      "referenced_attachments": 26,
-      "unreferenced_bytes_removed": 606805,
+      "referenced_attachments": 32,
+      "unreferenced_bytes_removed": 621550,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 5310,
+      "json_whitespace_bytes_saved": 6348,
       "identical_attachment_bytes_saved": 0,
       "identical_attachments": []
     },
     "ios": {
-      "referenced_attachments": 19,
-      "unreferenced_bytes_removed": 638983,
+      "referenced_attachments": 25,
+      "unreferenced_bytes_removed": 653728,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 3639,
+      "json_whitespace_bytes_saved": 4677,
       "identical_attachment_bytes_saved": 0,
       "identical_attachments": []
     }
