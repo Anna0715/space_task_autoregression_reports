@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T19:53:25+09:00",
+  "generated_at": "2026-12-11T12:33:18+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
@@ -3154,5 +3154,5 @@
   "report_media_policy": "E2E成功附截图，失败附问题截图和录屏；只有失败用例附录屏。API仅失败附媒体；本地原始证据保留。",
   "report_family": "space-task-regression",
   "classification": "空间/项目/任务 → 业务能力 → 核心场景",
-  "source_state_digest": "08d427c9ff486478fa37405036cc4feed186c3adf7846700a545778af875d4be"
+  "source_state_digest": "2ce3054c0dd1a2cdfb48823e69967b54d56ce2407acdf650eb409ad8e84afbc8"
 }
