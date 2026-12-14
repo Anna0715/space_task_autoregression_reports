@@ -2,29 +2,29 @@
   "method": "Lossless PNG IDAT recompression, JSON whitespace removal, and SHA256/byte-equal rendered attachment sharing; source evidence unchanged",
   "panels": {
     "api": {
-      "referenced_attachments": 189,
-      "unreferenced_bytes_removed": 145688,
+      "referenced_attachments": 208,
+      "unreferenced_bytes_removed": 175884,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 35364,
+      "json_whitespace_bytes_saved": 38651,
       "identical_attachment_bytes_saved": 0,
       "identical_attachments": []
     },
     "mac": {
-      "referenced_attachments": 32,
-      "unreferenced_bytes_removed": 621550,
+      "referenced_attachments": 35,
+      "unreferenced_bytes_removed": 715731,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 6348,
+      "json_whitespace_bytes_saved": 6805,
       "identical_attachment_bytes_saved": 0,
       "identical_attachments": []
     },
     "ios": {
-      "referenced_attachments": 25,
-      "unreferenced_bytes_removed": 653728,
+      "referenced_attachments": 29,
+      "unreferenced_bytes_removed": 744025,
       "successful_screenshot_display": [],
       "lossless_png_bytes_saved": 0,
-      "json_whitespace_bytes_saved": 4677,
+      "json_whitespace_bytes_saved": 5377,
       "identical_attachment_bytes_saved": 0,
       "identical_attachments": []
     }

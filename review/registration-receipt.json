@@ -2,30 +2,30 @@
   "registered": true,
   "workflow": {
     "repository": "Anna0715/space_task_autotest",
-    "sha": "d7127af45bc078bc3ccc1da6301d0aacf93883f1",
-    "run_id": "48753003512"
+    "sha": "c3dd7103b97bc02b2084e10bd62fd2473e0a2667",
+    "run_id": "49221354424"
   },
   "reports": [
     {
-      "cases": 189,
+      "cases": 208,
       "panel": "api",
-      "members": 9,
-      "report_id": "review-263fe64526f7e4203afcf9f2",
-      "required_members": 9
+      "members": 10,
+      "report_id": "review-c7f406097a79c5cc42ef2f67",
+      "required_members": 10
     },
     {
-      "cases": 32,
+      "cases": 35,
       "panel": "mac",
-      "members": 9,
-      "report_id": "review-63625e469039687bab2deed6",
-      "required_members": 9
+      "members": 10,
+      "report_id": "review-79f058b9b7c28bacfeea2ed2",
+      "required_members": 10
     },
     {
-      "cases": 25,
+      "cases": 29,
       "panel": "ios",
-      "members": 9,
-      "report_id": "review-b372f30c9e869305b900927f",
-      "required_members": 9
+      "members": 10,
+      "report_id": "review-ab2e34abb3840de32188a479",
+      "required_members": 10
     }
   ]
 }

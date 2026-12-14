@@ -2,40 +2,40 @@
   {
     "panel": "api",
     "identity": {
-      "report_id": "review-263fe64526f7e4203afcf9f2",
-      "run_id": "space-task-regression-api-cbc418ab09bcb582f802",
+      "report_id": "review-c7f406097a79c5cc42ef2f67",
+      "run_id": "space-task-regression-api-a0890d2328a444bcb889",
       "environment": "test",
-      "source_digest": "cbc418ab09bcb582f802269abdf7d954f5a8c3bf2cac2dc4d3079ddfb0d1ad45"
+      "source_digest": "a0890d2328a444bcb8890cd6abe90d0a095faf2f68f0a841f7a3de2ff4661b61"
     },
-    "cases": 189,
+    "cases": 208,
     "file": "api.json",
-    "standard_version": "2026-12-11.1",
+    "standard_version": "2026-12-11.3",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
   },
   {
     "panel": "mac",
     "identity": {
-      "report_id": "review-63625e469039687bab2deed6",
-      "run_id": "space-task-regression-mac-6599e3da17b4011d0a3e",
+      "report_id": "review-79f058b9b7c28bacfeea2ed2",
+      "run_id": "space-task-regression-mac-c17c30b0b7b6b6fdb226",
       "environment": "test",
-      "source_digest": "6599e3da17b4011d0a3e3dd90b23a9bb8ab9b8f6e210bc537634a2119641ff01"
+      "source_digest": "c17c30b0b7b6b6fdb226bd61bf979b80d7c99d78c5b1485b8f38fd0fa386496b"
     },
-    "cases": 32,
+    "cases": 35,
     "file": "mac.json",
-    "standard_version": "2026-12-11.1",
+    "standard_version": "2026-12-11.3",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
   },
   {
     "panel": "ios",
     "identity": {
-      "report_id": "review-b372f30c9e869305b900927f",
-      "run_id": "space-task-regression-ios-6d555561e2fb81139222",
+      "report_id": "review-ab2e34abb3840de32188a479",
+      "run_id": "space-task-regression-ios-e40be7b8055024306ca9",
       "environment": "test",
-      "source_digest": "6d555561e2fb811392225d8d22c23ed0a54099238191caf3eed721b2899fe49c"
+      "source_digest": "e40be7b8055024306ca9f99cfb8da53c5f81fcd8745cf95d0c9e7570b9f25d0f"
     },
-    "cases": 25,
+    "cases": 29,
     "file": "ios.json",
-    "standard_version": "2026-12-11.1",
+    "standard_version": "2026-12-11.3",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
   }
 ]
