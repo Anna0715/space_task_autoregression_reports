@@ -2,40 +2,40 @@
   {
     "panel": "api",
     "identity": {
-      "report_id": "review-c7f406097a79c5cc42ef2f67",
-      "run_id": "space-task-regression-api-a0890d2328a444bcb889",
+      "report_id": "review-657cf13d7e4c4e5458c24a3c",
+      "run_id": "space-task-regression-api-2a56c80908e76fd9fa53",
       "environment": "test",
-      "source_digest": "a0890d2328a444bcb8890cd6abe90d0a095faf2f68f0a841f7a3de2ff4661b61"
+      "source_digest": "2a56c80908e76fd9fa538cb9cb0a701c2932ec1f51c427d6a53404f0f8197ed7"
     },
     "cases": 208,
     "file": "api.json",
-    "standard_version": "2026-12-11.3",
+    "standard_version": "2026-12-14.2",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
   },
   {
     "panel": "mac",
     "identity": {
-      "report_id": "review-79f058b9b7c28bacfeea2ed2",
-      "run_id": "space-task-regression-mac-c17c30b0b7b6b6fdb226",
+      "report_id": "review-180e4a98927b35abc431a7d3",
+      "run_id": "space-task-regression-mac-756fad4c65d7d193e312",
       "environment": "test",
-      "source_digest": "c17c30b0b7b6b6fdb226bd61bf979b80d7c99d78c5b1485b8f38fd0fa386496b"
+      "source_digest": "756fad4c65d7d193e3122e9607690ae4fe421ceca803350b73410df89d16b798"
     },
     "cases": 35,
     "file": "mac.json",
-    "standard_version": "2026-12-11.3",
+    "standard_version": "2026-12-14.2",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
   },
   {
     "panel": "ios",
     "identity": {
-      "report_id": "review-ab2e34abb3840de32188a479",
-      "run_id": "space-task-regression-ios-e40be7b8055024306ca9",
+      "report_id": "review-a90447eb5491c1c3f8e2f98a",
+      "run_id": "space-task-regression-ios-69b3de53a32ea2cfe952",
       "environment": "test",
-      "source_digest": "e40be7b8055024306ca9f99cfb8da53c5f81fcd8745cf95d0c9e7570b9f25d0f"
+      "source_digest": "69b3de53a32ea2cfe952895ae9838ef3f6c33c7d44902153730e47f4630c011f"
     },
     "cases": 29,
     "file": "ios.json",
-    "standard_version": "2026-12-11.3",
+    "standard_version": "2026-12-14.2",
     "reference_style_sha256": "ce60c1ab0effa251ba5717d56714974f7fb0d1296bc1757a1ed0a13209c34c0f"
   }
 ]
