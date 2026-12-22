@@ -9,7 +9,7 @@
     },
     "cases": 208,
     "file": "api.json",
-    "standard_version": "2026-12-17.2",
+    "standard_version": "2026-12-22.1",
     "reference_style_sha256": "641dc67ebdfb9cee362fc04d6a2e2ba13973b823e5c2b234cde90b0fb55e2176"
   },
   {
@@ -22,7 +22,7 @@
     },
     "cases": 35,
     "file": "mac.json",
-    "standard_version": "2026-12-17.2",
+    "standard_version": "2026-12-22.1",
     "reference_style_sha256": "641dc67ebdfb9cee362fc04d6a2e2ba13973b823e5c2b234cde90b0fb55e2176"
   },
   {
@@ -35,7 +35,7 @@
     },
     "cases": 29,
     "file": "ios.json",
-    "standard_version": "2026-12-17.2",
+    "standard_version": "2026-12-22.1",
     "reference_style_sha256": "641dc67ebdfb9cee362fc04d6a2e2ba13973b823e5c2b234cde90b0fb55e2176"
   }
 ]
