@@ -1,11 +1,11 @@
 {
-  "generated_at": "2026-12-23T16:10:39+09:00",
+  "generated_at": "2026-12-23T21:42:21+09:00",
   "ui_platform": "all",
   "execution_scope": "真实已存最新结果；渲染不代表重新执行。",
   "panels": {
     "api": {
       "counts": {
-        "skipped": 208
+        "skipped": 211
       },
       "cases": [
         {
@@ -294,6 +294,18 @@
           "screenshot_count": 0,
           "source_screenshot_count": 0,
           "step_definition_count": 4,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-PR-A-8BEFEB9169",
+          "name": "写汇报可选全部有权项目",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
           "actual_step_count": 0
         },
         {
@@ -2503,6 +2515,30 @@
           "source_screenshot_count": 0,
           "step_definition_count": 17,
           "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-A-246EDF080A",
+          "name": "写汇报可选全部有权任务",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
+        },
+        {
+          "id": "RG-TK-A-8BC7E90ED2",
+          "name": "从他人汇报建任务只可选本企业项目",
+          "status": "skipped",
+          "report_client": "service",
+          "executed_at": null,
+          "recording_count": 0,
+          "screenshot_count": 0,
+          "source_screenshot_count": 0,
+          "step_definition_count": 1,
+          "actual_step_count": 0
         }
       ]
     },
@@ -3465,5 +3501,5 @@
   "report_media_policy": "E2E成功附截图，失败附问题截图和录屏；只有失败用例附录屏。API仅失败附媒体；本地原始证据保留。",
   "report_family": "space-task-regression",
   "classification": "空间/项目/任务 → 业务能力 → 核心场景",
-  "source_state_digest": "d25c6f5d1b3e9412362a86cc40868e80210e5eb8c859e3dc3f696ec72a643218"
+  "source_state_digest": "d8a3ce67950a3a3ee7a8850fba3e9bae4a225fe3dff3136e53076025e5a4305a"
 }

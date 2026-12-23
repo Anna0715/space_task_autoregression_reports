@@ -2,15 +2,15 @@
   "registered": true,
   "workflow": {
     "repository": "Anna0715/space_task_autotest",
-    "sha": "1b35ea62ea5268d3b9b83b62e3e3c868eb78e593",
-    "run_id": "51272922577"
+    "sha": "d3910328c2483eaa3083c6b22a709749ba4533df",
+    "run_id": "51334596392"
   },
   "reports": [
     {
-      "cases": 208,
+      "cases": 211,
       "panel": "api",
       "members": 12,
-      "report_id": "review-657cf13d7e4c4e5458c24a3c",
+      "report_id": "review-552f50178ce64c9db94a53a0",
       "required_members": 12
     },
     {
